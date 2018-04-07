@@ -11,3 +11,6 @@
 `git push -u origin master`
 
 Project baru berhasil ditambahkan ke github ^_^
+
+7. untuk mengambil perubahan baru dari github 
+`git pull origin master`

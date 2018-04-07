@@ -9,6 +9,7 @@
 > `git commit -m "message"`
 6. Push(Masukkan) project ke github dengan perintah:
 > `git push -u origin master` 
+
 > note: -u hanya digunakan untuk project pertama kali, setelah itu tidak diperlukan, langsung origin
 
 Project baru berhasil ditambahkan ke github ^_^

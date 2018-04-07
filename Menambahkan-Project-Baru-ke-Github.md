@@ -8,7 +8,7 @@
 5. Commit file memberikan status file yang siap di push(dimasukkan) ke github dengan perintah:
 `git commit -m "message"`
 6. Push(Masukkan) project ke github dengan perintah:
-`git push -u origin master`
+`git push -u origin master` //// > -u hanya digunakan untuk project pertama kali, setelah itu tidak diperlukan, langsung origin
 
 Project baru berhasil ditambahkan ke github ^_^
 
